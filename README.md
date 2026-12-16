@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Data Privacy Controls (Foundry)](https://palantir.com)**  
-
-  Enterprise data governance and privacy suite enforcing purpose-based access controls, sensitivity markings, dynamic row/column masking, and cryptographic audit trails across operational data.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Cloud data security and dynamic access control platform automating attribute-based policies (ABAC), dynamic data masking, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Enterprise data governance and privacy platform (founded by the creators of Apache Ranger) providing unified fine-grained access control, encryption, and dynamic PII masking across hybrid clouds.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise Trust Intelligence platform uniting privacy compliance automation, universal consent management, DSAR fulfillment, AI governance, and third-party risk management.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-augmented data intelligence platform specializing in automated PII/PHI sensitive data discovery, classification, data minimization, and privacy regulation compliance.
-
-
-
-- **[Skyflow](https://skyflow.com)**  
-
-  Zero-trust Data Privacy Vault API isolating, tokenizing, and governing sensitive PII, PCI, and PHI records with polymorphic encryption and fine-grained access workflows.
-
-
-
-- **[Securiti (Data Command Center)](https://securiti.ai)**  
-
-  Unified data security, privacy, governance, and AI posture platform automating DSPM, DSR fulfillment, consent orchestration, and LLM data firewall controls.
-
-
-
-- **[Transcend](https://transcend.io)**  
-
-  Modern privacy infrastructure platform encoding user consent preferences and automating end-to-end Data Subject Requests (DSARs) and data deletion across hundreds of SaaS and internal databases.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  Cloud-native Data Loss Prevention (DLP) platform using machine learning detectors to discover, classify, and redact PII, secrets, and PCI data across SaaS apps, Slack, and generative AI prompts.
-
-
-
-- **[Cyral (Acquired by Varonis)](https://cyral.com)**  
-
-  Cloud-native database activity monitoring (DAM) and stateless data proxy enforcing SSO authentication, dynamic row/column masking, and real-time query governance.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Data Privacy Controls (Foundry)](https://palantir.com)** | Enterprise data governance and privacy suite enforcing purpose-based access controls, sensitivity markings, dynamic row/column masking, and cryptographic audit trails across operational data. | Discovery packages from **£50,000–£250,000+** (UK G-Cloud); enterprise contracts scale by compute seconds. | **Developer / Builder tier** (`build.palantir.com`): capped at **5 users** and **50 Ontology object types**; no self-serve enterprise free trial. | **~$420B–$430B** market cap (**~$7.29B** TTM revenue) |
+| **[OneTrust](https://onetrust.com)** | Enterprise Trust Intelligence platform uniting privacy compliance automation, universal consent management, DSAR fulfillment, AI governance, and third-party risk management. | Starts at **$10,000/year** minimum annual platform contract (plus 20–40% first-year onboarding). | **Free standalone tools** only (basic cookie banner gallery & CCPA opt-out notice builder); **14-day / scoped sales sandbox** upon demo request. | **$4.5B** valuation (**$500M** ARR) |
+| **[Securiti (Data Command Center)](https://securiti.ai)** | Unified data security, privacy, governance, and AI posture platform automating DSPM, DSR fulfillment, consent orchestration, and LLM data firewall controls. | AI Security/Firewall tiers start at **$199/month** (Pro); companion utility apps from **$10/month**; enterprise platform custom-quoted. | **Free Forever AI Security tier**: capped at **1,000 requests/month** and **7-day log retention**; enterprise PoC scoped via sales. | **$1.725B** acquisition by Veeam (**~$75M+** est. ARR) |
+| **[BigID](https://bigid.com)** | AI-augmented data intelligence platform specializing in automated PII/PHI sensitive data discovery, classification, data minimization, and privacy regulation compliance. | Baseline discovery packages start around **$25,000–$35,000/year** (AWS Marketplace foundational listings up to ~$175,000/year). | **Guided PoC only** (typically **14–30 days** scoped to a single data source or initial AI/privacy assessment); no self-serve free tier. | **$1B+** valuation (**$100M+** ARR) |
+| **[Immuta](https://immuta.com)** | Cloud data security and dynamic access control platform automating attribute-based policies (ABAC), dynamic data masking, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift. | Starts around **£2,500/user/year** (access users) and **£8,000/user/year** (policy admins) per UK G-Cloud benchmarks. | **Guided PoC only** (typically **2–4 weeks** with sales-provisioned limits on connectable data sources and tables); no self-serve free trial. | **$1B** valuation (**~$23M–$100M** est. ARR) |
+| **[Skyflow](https://skyflow.com)** | Zero-trust Data Privacy Vault API isolating, tokenizing, and governing sensitive PII, PCI, and PHI records with polymorphic encryption and fine-grained access workflows. | Production annual contracts typically start around **$195,000/year** (based on Vendr procurement benchmarks). | **Free Developer / Sandbox environment**: restricted to **non-production use** with hard caps on data volume and API calls. | **~$300M–$410M** est. valuation (**$100M+** raised) |
+| **[Transcend](https://transcend.io)** | Modern privacy infrastructure platform encoding user consent preferences and automating end-to-end Data Subject Requests (DSARs) and data deletion across hundreds of SaaS and internal databases. | Paid plans start at approximately **$10,000/year** (modular pricing based on connected systems and monthly DSR volume). | **Sales-guided evaluation** only (custom demo/sandbox scoped to baseline DSR request caps); no self-serve free trial. | **~$135M–$190M** est. valuation (**~$90M** raised) |
+| **[Privacera](https://privacera.com)** | Enterprise data governance and privacy platform (founded by the creators of Apache Ranger) providing unified fine-grained access control, encryption, and dynamic PII masking across hybrid clouds. | Custom enterprise quote (typically **~$25,000+/year** via AWS Marketplace private offers, scaling by data sources and agents). | **AWS Marketplace / sales-scoped free trial** (time-limited PoC, typically **14–30 days**, capped by connected data sources and query volume). | **~$20M–$38M** est. ARR (**~$68M** raised) |
+| **[Nightfall AI](https://nightfall.ai)** | Cloud-native Data Loss Prevention (DLP) platform using machine learning detectors to discover, classify, and redact PII, secrets, and PCI data across SaaS apps, Slack, and generative AI prompts. | Per-user annual subscription (Foundation edition includes **150 GB** data-at-rest discovery); Developer APIs start at **$0/month**. | **Free Forever Developer API tier**: up to **3 GB/month** scanned; Workforce platform offers a **7-day Proof of Value (PoV)** trial. | **~$10M–$35M** est. ARR (**~$64M** raised) |
+| **[Cyral (Acquired by Varonis)](https://cyral.com)** | Cloud-native database activity monitoring (DAM) and stateless data proxy enforcing SSO authentication, dynamic row/column masking, and real-time query governance. | Starts at **$50/identity/month** (Access tier) or **$525/database/month** for small database blocks. | **Free Forever Discovery tier**: **$0/month** limited to **1 user** and basic database discovery; time-limited free trial for full DAM features. | **~$25M** est. acquisition price (March 2025) |
 
 
 
